@@ -1,6 +1,6 @@
 {
   "name": "@harvard-lts/mirador-eda-plugin",
-  "version": "2.0.3",
+  "version": "2.0.4",
   "description": "A Mirador plugin for displaying Emily Dickinson Archive transcriptions with toggleable line breaks and editorial marks",
   "module": "dist/es/index.js",
   "files": [
@@ -71,7 +71,7 @@
     "parcel": "^2.8.3",
     "rollup": "^3.29.5",
     "url": "^0.11.4",
-    "vite": "^8.0.16",
+    "vite": "^8.4.5",
     "vitest": "^5.0.5"
   },
   "allowScripts": {
